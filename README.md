@@ -1,8 +1,13 @@
 # Mathematical Discoveries on OEIS Sequences A046235 and A377466
 
-**Author:** Discovery Project  
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24293315.svg)](https://doi.org/10.5281/zenodo.24293315)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![OEIS Status](https://img.shields.io/badge/OEIS-A046235%20%7C%20A377466-blue)](https://oeis.org/A046235)
+
+**Author:** Abhi Dinkale  
+**Published Record:** [zenodo.org/records/24293315](https://zenodo.org/records/24293315)  
+**Permanent DOI:** [10.5281/zenodo.24293315](https://doi.org/10.5281/zenodo.24293315)  
 **Date:** November 2026  
-**License:** MIT  
 
 This repository provides reproducible code, formal proofs, and verification benchmarks for new mathematical contributions to the **On-Line Encyclopedia of Integer Sequences (OEIS)**:
 
